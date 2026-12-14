@@ -1,0 +1,6 @@
+{
+  "name": "Gujarati Dialect-Aware Multi-Task NLP Analyzer",
+  "description": "Multi-task Gujarati NLP analyzer and inter-dialect translator supporting Kathiyawadi, Surti, Central Charotari, and North Gujarati with dialect detection, topic classification, toxicity screening, NER, and speech transcription.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
